@@ -1,0 +1,55 @@
+.sidebar {
+  width: 255px;
+  background: #ffffff;
+  padding: 25px;
+  border-right: 1px solid #eee;
+  font-family: 'Poppins', sans-serif;
+}
+
+.sidebar-title {
+  font-size: 25px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.sidebar-subtitle {
+  font-size: 19px;
+  font-weight: 600;
+  color: #888;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.main-list,
+.sub-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-item {
+  padding: 10px 8px;
+  font-size: 21px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.main-item:hover {
+  background: #f5e9fa;
+  color: #8e44ad;
+}
+
+.sub-list li {
+  padding: 8px 15px;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sub-list li:hover {
+  color: #8e44ad;
+}
